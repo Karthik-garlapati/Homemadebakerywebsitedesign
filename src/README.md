@@ -14,6 +14,16 @@ A beautiful, modern bakery website for Sweet Whirl - handcrafted with love using
 
 ## 🚀 Deploy to Vercel
 
+### **IMPORTANT: Files You Need**
+
+All required files are now included! ✅
+- `index.html` - Entry point
+- `vite.config.ts` - Vite configuration  
+- `tsconfig.json` - TypeScript config
+- `package.json` - Dependencies
+- `vercel.json` - Deployment config
+- `/src/main.tsx` - React entry point
+
 ### Option 1: Deploy from GitHub (Recommended)
 
 1. **Push your code to GitHub:**
