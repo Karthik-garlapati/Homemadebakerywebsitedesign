@@ -9,6 +9,7 @@ import { Navigation } from './components/Navigation';
 import { LoadingAnimation } from './components/LoadingAnimation';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [showLoading, setShowLoading] = useState(true);
@@ -51,6 +52,7 @@ export default function App() {
           </motion.div>
         )}
       </AnimatePresence>
+      <Analytics />
     </div>
   );
 }
