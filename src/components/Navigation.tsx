@@ -1,8 +1,13 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import { trackOrderClick } from '../src/analytics';
 
 export function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const handleOrderClick = () => {
+    trackOrderClick('Navigation Bar');
+  };
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -56,6 +61,7 @@ export function Navigation() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-gradient-to-r from-[#E8A5A5] to-[#D4A5C9] text-white px-6 py-2 rounded-full font-medium hover:shadow-lg hover:scale-105 transition-all duration-300"
+                onClick={handleOrderClick}
               >
                 Order Now
               </a>
@@ -95,6 +101,7 @@ export function Navigation() {
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="bg-gradient-to-r from-[#E8A5A5] to-[#D4A5C9] text-white px-6 py-2 rounded-full font-medium text-center hover:shadow-lg transition-all duration-300"
+                  onClick={handleOrderClick}
                 >
                   Order Now
                 </a>

@@ -3,6 +3,7 @@ import browniesImage from 'figma:asset/1fa395dd5479978ac5d5b2cc6011747f927abf18.
 import birthdayCakeImage from 'figma:asset/b95acacfc2b1070b741856d465ec0a82b7693303.png';
 import roseCookiesImage from 'figma:asset/d82e786fc944da820d07d0a44c23c93c4a101c6e.png';
 import lotusBiscoffImage from 'figma:asset/599504525f99be4d660b9166a0f29a2ab586f7eb.png';
+import tierCakeImage from 'figma:asset/4a05b808a007cda9f1a3ddc6b086dbe21426c81a.png';
 
 const products = [
   {
@@ -34,6 +35,12 @@ const products = [
     name: 'Rose Cookies',
     description: 'Handmade rose-shaped cookies with love',
     image: roseCookiesImage
+  },
+  {
+    id: 6,
+    name: 'Elegant Tier Cake',
+    description: 'Stunning two-tier cake with gold accents and white roses',
+    image: tierCakeImage
   }
 ];
 
@@ -143,6 +150,25 @@ export function BestSellers() {
               </h3>
               <p className="text-white/90 text-xs">
                 {products[4].description}
+              </p>
+            </div>
+          </div>
+
+          {/* Product 6 - Large */}
+          <div 
+            className="col-span-2 row-span-2 bg-gradient-to-b from-[#FFF5F5] to-white rounded-3xl overflow-hidden shadow-lg relative"
+          >
+            <img 
+              src={products[5].image}
+              alt={products[5].name}
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+              <h3 className="text-xl font-semibold text-white mb-1">
+                {products[5].name}
+              </h3>
+              <p className="text-white/90 text-sm">
+                {products[5].description}
               </p>
             </div>
           </div>

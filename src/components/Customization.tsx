@@ -1,7 +1,12 @@
 import { Cake, Heart, Sparkles } from 'lucide-react';
 import customCakeImage from 'figma:asset/79f4a099620ad61a469e08e01e9882123696afbe.png';
+import { trackOrderClick } from '../src/analytics';
 
 export function Customization() {
+  const handleCustomOrderClick = () => {
+    trackOrderClick('Custom Cake Section');
+  };
+
   return (
     <section id="custom" className="py-20 bg-gradient-to-b from-[#FFF9F5] to-white">
       <div className="container mx-auto px-4">
@@ -73,6 +78,7 @@ export function Customization() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white text-[#8B5E5E] px-8 py-3 rounded-full font-medium hover:shadow-xl hover:scale-105 transition-all duration-300 inline-block"
+                  onClick={handleCustomOrderClick}
                 >
                   Request Custom Order
                 </a>

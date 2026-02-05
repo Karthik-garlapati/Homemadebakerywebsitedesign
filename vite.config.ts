@@ -24,6 +24,7 @@
         'figma:asset/8f3f3423696953dda3c7f4c3b494172bc2d71abe.png': path.resolve(__dirname, './src/assets/8f3f3423696953dda3c7f4c3b494172bc2d71abe.png'),
         'figma:asset/79f4a099620ad61a469e08e01e9882123696afbe.png': path.resolve(__dirname, './src/assets/79f4a099620ad61a469e08e01e9882123696afbe.png'),
         'figma:asset/599504525f99be4d660b9166a0f29a2ab586f7eb.png': path.resolve(__dirname, './src/assets/599504525f99be4d660b9166a0f29a2ab586f7eb.png'),
+        'figma:asset/4a05b808a007cda9f1a3ddc6b086dbe21426c81a.png': path.resolve(__dirname, './src/assets/4a05b808a007cda9f1a3ddc6b086dbe21426c81a.png'),
         'figma:asset/1fa395dd5479978ac5d5b2cc6011747f927abf18.png': path.resolve(__dirname, './src/assets/1fa395dd5479978ac5d5b2cc6011747f927abf18.png'),
         'embla-carousel-react@8.6.0': 'embla-carousel-react',
         'cmdk@1.1.1': 'cmdk',

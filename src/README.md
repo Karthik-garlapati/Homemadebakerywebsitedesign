@@ -123,10 +123,24 @@ After deploying to Vercel:
 
 ## 📊 Add Analytics (Optional)
 
-To track website visitors, you can add:
-- Google Analytics
+**Google Analytics is already integrated!** 🎉
+
+To activate visitor tracking:
+1. See **[ANALYTICS_SETUP.md](./ANALYTICS_SETUP.md)** for complete instructions
+2. Get your free Google Analytics Measurement ID
+3. Add it to `/src/config.ts`
+4. Deploy and start tracking!
+
+**What you'll track:**
+- Number of visitors (daily, weekly, monthly)
+- "Order Now" button clicks
+- User locations and devices
+- Session duration and page views
+- Traffic sources
+
+**Alternative options:**
 - Vercel Analytics (one-click in dashboard)
-- Plausible Analytics
+- Plausible Analytics (privacy-focused)
 
 ## 🎨 Technology Stack
 

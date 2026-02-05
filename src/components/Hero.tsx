@@ -1,6 +1,7 @@
 import heroImage from 'figma:asset/a52b4e2d1148510c28303c8e434faa10661f974c.png';
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
+import { trackOrderClick } from '../src/analytics';
 
 export function Hero() {
   const ref = useRef(null);
@@ -39,6 +40,10 @@ export function Hero() {
   const y1 = useTransform(scrollYProgress, [0, 1], [0, 200]);
   const y2 = useTransform(scrollYProgress, [0, 1], [0, 100]);
   const y3 = useTransform(scrollYProgress, [0, 1], [0, -50]);
+
+  const handleOrderClick = () => {
+    trackOrderClick('Hero Section');
+  };
 
   return (
     <section ref={ref} className="relative bg-gradient-to-b from-[#FFF5F5] to-[#FFF9F5] pt-32 md:pt-40 pb-32 overflow-hidden">
@@ -84,6 +89,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 3.8, ease: "easeOut" }}
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
+              onClick={handleOrderClick}
             >
               Order Now
               <AnimatePresence>
